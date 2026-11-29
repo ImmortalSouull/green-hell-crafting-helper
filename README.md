@@ -1,0 +1,74 @@
+# Crafting Helper (Green Hell)
+
+**English** | [Русский](README.ru.md) | [Polski](README.pl.md)
+
+![Crafting Helper](showcase/nexus/final/01_cover.jpg)
+
+Green Hell gives you no way to see recipes until you've crafted them. A common complaint in recent negative Steam
+reviews is that you need a wiki or YouTube open on a second screen just to know what to put on the crafting table.
+
+Crafting Helper adds an in-game **recipe book**:
+
+| | |
+|---|---|
+| **K** | Open / close the recipe book (any time: walking around or with the backpack open). |
+| **Search** | Type an item **or an ingredient**: "stone" finds every recipe that uses stone. |
+| **Can craft now** | Shows only what you can make right now from your backpack (and what you hold). |
+| **Ingredients** | Shows `have / need` for every ingredient. If an ingredient has its own recipe, click **recipe** to jump to it. The **Used to craft** list shows what an item is used for. |
+| **Put on crafting table** | One click puts all the ingredients on the crafting table, including heavy items you're carrying, like long sticks. Then just press **Craft**. |
+| **Pin to screen** | Pin up to 5 recipes. They stay on screen with live `have / need` counts while you gather. |
+| **Building** | Constructions (shelters, fire, racks...) with what they need. |
+
+- Locked recipes (blueprints you haven't found) are marked **locked**.
+- Uses the game's own item names and icons, so it follows the game's language. The mod's own text is in English
+  and Russian.
+- Esc first clears the search, then closes the book. While the book is open, keys don't trigger game actions.
+
+## Install
+**Easiest:** download `GreenHellCraftingHelper-<version>-with-BepInEx.zip` and extract it into the Green Hell folder
+(next to `GH.exe`). It contains BepInEx and the mod. Start the game and press **K**.
+
+**Manual:**
+1. Install **BepInEx 5** (x64): download `BepInEx_win_x64_5.4.23.x.zip` from
+   [BepInEx releases](https://github.com/BepInEx/BepInEx/releases) and unzip it into the Green Hell folder (next to
+   `GH.exe`). Start the game once and quit.
+2. Copy the `GreenHellCraftingHelper` folder into `Green Hell\BepInEx\plugins\`.
+3. Start the game and press **K**.
+
+## Settings
+`Green Hell\BepInEx\config\immortalsouul.greenhell.craftinghelper.cfg` (created after the first start):
+- `OpenRecipeBook`: the hotkey (default `K`).
+- `ShowAllRecipes`: `true` shows every recipe in the game. `false` shows only recipes already in your notebook
+  (no spoilers).
+- `Scale`: UI scale (`0` = automatic).
+- `ShowBackpackHint`: the small "[K] Recipe Book" hint shown with the backpack open.
+
+## Compatibility
+- Tested on Green Hell **v2.9.5** (build 114117), Survival: single player and co-op (host + one friend).
+- It changes no game files and doesn't touch your saves. Pinned recipes are stored in the config file.
+- Co-op: works for the host and for friends who have the mod (each player's book and table are their own).
+  Players without the mod are not affected.
+
+## Changes
+- **1.1.0**
+  - Fixed: after switching between keyboard and gamepad, **K** stopped opening the book. BepInEx's hotkey check
+    ignores a key while any other key or gamepad button counts as held; the mod now checks only K (and its modifiers).
+  - Fixed: "Put on crafting table" with a weapon in your hands (e.g. the **Bow** for a Fire Bow) and the backpack
+    closed could leave the crafting hands looping forever, with moving, turning and the inspection wheel (C) blocked.
+    The mod now opens the backpack first and waits for the game, like crafting by hand.
+  - Safety net: Craft never starts without the game's crafting mode, and if crafting still gets stuck the mod cancels
+    it after 1.5 s and gives the ingredients back.
+  - Messages are shown on screen after the book closes.
+- **1.0.0**: first release.
+
+## Uninstall
+Delete `BepInEx\plugins\GreenHellCraftingHelper`.
+
+## Credits
+- Mod created by Claude (Anthropic AI) for [ImmortalSouull](https://www.nexusmods.com/profile/ImmortalSouull), who
+  publishes it.
+- BepInEx and HarmonyX by the BepInEx team.
+- Green Hell by Creepy Jar.
+
+## License
+© 2026 ImmortalSouull. All rights reserved — this mod is **not open source**. It is published only here on GitHub and on [Nexus Mods](https://www.nexusmods.com/greenhell/mods/145). You may play it, show it in videos and streams (name the mod, its author ImmortalSouull and the page you downloaded it from, with a link) and add it to Nexus Collections. Re-uploads, modified versions, translations and reusing the code need my permission — Discord: **immortal_souul**. Full terms: [LICENSE](LICENSE); third-party parts: [THIRD_PARTY_NOTICES.txt](THIRD_PARTY_NOTICES.txt).
