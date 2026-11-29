@@ -2,4 +2,5 @@ THIRD-PARTY NOTICES for Crafting Helper (Green Hell)
 ============================================================
 
 BepInEx and HarmonyX - https://github.com/BepInEx/BepInEx - LGPL 2.1 / MIT.
-Not shipped with the mod: the player installs BepInEx separately; the mod only links against it.
+The "-with-BepInEx" package ships BepInEx unmodified together with its license files; the plain
+package does not include it (the mod only links against it).
