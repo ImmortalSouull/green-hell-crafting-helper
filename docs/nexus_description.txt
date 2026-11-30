@@ -1,5 +1,3 @@
-[center][img]https://raw.githubusercontent.com/ImmortalSouull/green-hell-crafting-helper/main/docs/images/banner.png[/img][/center]
-
 Green Hell gives you no way to see recipes until you've crafted them. A common complaint in recent negative Steam reviews is that you need a wiki or YouTube open on a second screen just to know what to put on the crafting table.
 
 Crafting Helper adds an in-game [b]recipe book[/b]:
