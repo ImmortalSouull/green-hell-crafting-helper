@@ -13,15 +13,15 @@ Crafting Helper adds an in-game **recipe book**:
 |---|---|
 | **K** | Open / close the recipe book (any time: walking around or with the backpack open). |
 | **Search** | Type an item **or an ingredient**: "stone" finds every recipe that uses stone. |
-| **Can craft now** | Shows only what you can make right now from your backpack (and what you hold). |
+| **Can craft now** | Shows only what you can make right now from your backpack (and what you hold), and how many times (`ready x3`). |
 | **Ingredients** | Shows `have / need` for every ingredient. If an ingredient has its own recipe, click **recipe** to jump to it. The **Used to craft** list shows what an item is used for. |
 | **Put on crafting table** | One click puts all the ingredients on the crafting table, including heavy items you're carrying, like long sticks. Then just press **Craft**. |
-| **Pin to screen** | Pin up to 5 recipes. They stay on screen with live `have / need` counts while you gather. |
+| **Pin to screen** | Pin up to 5 recipes. They stay on screen with live `have / need` counts while you gather, a message tells you when you have everything, and **Shift+K** hides / shows them. |
 | **Building** | Constructions (shelters, fire, racks...) with what they need. |
 
 - Locked recipes (blueprints you haven't found) are marked **locked**.
-- Uses the game's own item names and icons, so it follows the game's language. The mod's own text is in English
-  and Russian.
+- Uses the game's own item names and icons, so it follows the game's language. The mod's own text is in English,
+  Russian and Polish.
 - Esc first clears the search, then closes the book. While the book is open, keys don't trigger game actions.
 
 ## Install
@@ -42,6 +42,10 @@ Crafting Helper adds an in-game **recipe book**:
   (no spoilers).
 - `Scale`: UI scale (`0` = automatic).
 - `ShowBackpackHint`: the small "[K] Recipe Book" hint shown with the backpack open.
+- `TogglePinnedRecipes`: the key that hides / shows the pinned recipes (default `Shift+K`).
+- `NotifyPinnedReady`: the message when everything for a pinned recipe is collected.
+- `SendErrorReports`: when the mod hits an error it sends a short report (error text, mod and game version, no
+  personal data) so it can be fixed. `false` turns it off.
 
 ## Compatibility
 - Tested on Green Hell **v2.9.5** (build 114117), Survival: single player and co-op (host + one friend).
@@ -50,6 +54,12 @@ Crafting Helper adds an in-game **recipe book**:
   Players without the mod are not affected.
 
 ## Changes
+- **1.2.0**
+  - The list shows how many times you can craft something right now (`ready x3`), the recipe page too.
+  - Pinned recipes: "ready" when you have everything, a message the moment you've collected the last ingredient,
+    **Shift+K** hides / shows them. Their box no longer cuts off the last ingredient.
+  - The mod's text in Polish (when the game is in Polish).
+  - Error reports (can be turned off), so problems players hit get fixed faster.
 - **1.1.0**
   - Fixed: after switching between keyboard and gamepad, **K** stopped opening the book. BepInEx's hotkey check
     ignores a key while any other key or gamepad button counts as held; the mod now checks only K (and its modifiers).

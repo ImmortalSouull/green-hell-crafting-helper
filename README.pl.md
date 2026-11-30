@@ -13,15 +13,15 @@ Crafting Helper dodaje do gry **księgę przepisów**:
 |---|---|
 | **K** | Otwórz / zamknij księgę przepisów (w każdej chwili: podczas chodzenia lub z otwartym plecakiem). |
 | **Szukaj** | Wpisz przedmiot **lub składnik**: „kamień” znajdzie każdy przepis, który używa kamienia. |
-| **Można zrobić teraz** | Pokazuje tylko to, co możesz zrobić od razu z plecaka (i z tego, co trzymasz). |
+| **Można zrobić teraz** | Pokazuje tylko to, co możesz zrobić od razu z plecaka (i z tego, co trzymasz), oraz ile razy (`gotowe x3`). |
 | **Składniki** | Pokazuje `masz / potrzeba` dla każdego składnika. Jeśli składnik ma własny przepis, kliknij **przepis**, aby do niego przejść. Lista **Używane do** pokazuje, do czego służy przedmiot. |
 | **Połóż na stole** | Jedno kliknięcie kładzie wszystkie składniki na stole rzemieślniczym, także ciężkie przedmioty, które niesiesz, np. długie kije. Potem wystarczy nacisnąć **Wytwórz**. |
-| **Przypnij do ekranu** | Przypnij do 5 przepisów. Zostają na ekranie z bieżącymi licznikami `masz / potrzeba`, gdy zbierasz. |
+| **Przypnij do ekranu** | Przypnij do 5 przepisów. Zostają na ekranie z bieżącymi licznikami `masz / potrzeba`, gdy zbierasz; gdy masz już wszystko, pojawi się komunikat, a **Shift+K** je ukrywa / pokazuje. |
 | **Budowanie** | Konstrukcje (schronienia, ognisko, stojaki...) z tym, czego wymagają. |
 
 - Zablokowane przepisy (plany, których nie znalazłeś) są oznaczone jako **zablokowane**.
-- Używa nazw i ikon przedmiotów z samej gry, więc podąża za językiem gry. Własne teksty moda są po angielsku
-  i rosyjsku.
+- Używa nazw i ikon przedmiotów z samej gry, więc podąża za językiem gry. Własne teksty moda są po angielsku,
+  rosyjsku i polsku.
 - Esc najpierw czyści wyszukiwanie, potem zamyka księgę. Gdy księga jest otwarta, klawisze nie wywołują akcji gry.
 
 ## Instalacja
@@ -42,6 +42,10 @@ Crafting Helper dodaje do gry **księgę przepisów**:
   (bez spoilerów).
 - `Scale`: skala interfejsu (`0` = automatyczna).
 - `ShowBackpackHint`: mała podpowiedź „[K] Księga przepisów” przy otwartym plecaku.
+- `TogglePinnedRecipes`: klawisz, który ukrywa / pokazuje przypięte przepisy (domyślnie `Shift+K`).
+- `NotifyPinnedReady`: komunikat, gdy zebrano wszystko do przypiętego przepisu.
+- `SendErrorReports`: przy błędzie mod wysyła krótki raport (treść błędu, wersje moda i gry, bez danych
+  osobowych), żeby go naprawić. `false` wyłącza.
 
 ## Zgodność
 - Sprawdzone na Green Hell **v2.9.5** (build 114117), Przetrwanie: gra jednoosobowa i kooperacja (host + znajomy).
@@ -50,6 +54,12 @@ Crafting Helper dodaje do gry **księgę przepisów**:
   nic nie zauważą.
 
 ## Zmiany
+- **1.2.0**
+  - Lista pokazuje, ile razy możesz coś teraz zrobić (`gotowe x3`), strona przepisu też.
+  - Przypięte przepisy: „gotowe”, gdy masz wszystko, komunikat w chwili zebrania ostatniego składnika,
+    **Shift+K** je ukrywa / pokazuje. Ramka nie ucina już ostatniego składnika.
+  - Teksty moda po polsku (gdy gra jest po polsku).
+  - Raporty błędów (można wyłączyć), żeby szybciej naprawiać to, na co trafiają gracze.
 - **1.1.0**
   - Naprawione: po przełączeniu między klawiaturą a padem **K** przestawało otwierać księgę. Sprawdzanie skrótu w
     BepInEx nie działa, gdy wciśnięty jest jakikolwiek inny klawisz lub przycisk pada; mod sprawdza teraz tylko K.
