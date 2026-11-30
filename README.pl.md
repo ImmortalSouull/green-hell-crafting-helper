@@ -1,8 +1,16 @@
-# Crafting Helper (Green Hell)
+<!-- header:start -->
+<p align="center"><img src="docs/images/banner.png" alt="green-hell-crafting-helper" width="100%"></p>
+
+<p align="center">
+  <a href="https://github.com/ImmortalSouull/green-hell-crafting-helper/releases/latest"><img alt="Download" src="https://img.shields.io/github/v/release/ImmortalSouull/green-hell-crafting-helper?style=for-the-badge&color=7a2420&label=version"></a>
+  <img alt="Game" src="https://img.shields.io/badge/game-Green%20Hell-26262c?style=for-the-badge">
+  <a href="https://www.nexusmods.com/greenhell/mods/145"><img alt="Nexus Mods" src="https://img.shields.io/badge/Nexus-Mods-26262c?style=for-the-badge"></a>
+  <a href="https://github.com/ImmortalSouull"><img alt="Author" src="https://img.shields.io/badge/by-ImmortalSouull-26262c?style=for-the-badge"></a>
+</p>
+<!-- header:end -->
 
 [English](README.md) | [Русский](README.ru.md) | **Polski**
 
-![Crafting Helper](showcase/nexus/final/01_cover.jpg)
 
 W Green Hell nie da się podejrzeć przepisu, dopóki go nie wytworzysz. Częsta skarga w świeżych negatywnych recenzjach
 na Steam: żeby wiedzieć, co położyć na stole rzemieślniczym, trzeba mieć wiki albo YouTube na drugim ekranie.

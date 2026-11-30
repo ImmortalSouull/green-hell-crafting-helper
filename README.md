@@ -1,8 +1,16 @@
-# Crafting Helper (Green Hell)
+<!-- header:start -->
+<p align="center"><img src="docs/images/banner.png" alt="green-hell-crafting-helper" width="100%"></p>
+
+<p align="center">
+  <a href="https://github.com/ImmortalSouull/green-hell-crafting-helper/releases/latest"><img alt="Download" src="https://img.shields.io/github/v/release/ImmortalSouull/green-hell-crafting-helper?style=for-the-badge&color=7a2420&label=version"></a>
+  <img alt="Game" src="https://img.shields.io/badge/game-Green%20Hell-26262c?style=for-the-badge">
+  <a href="https://www.nexusmods.com/greenhell/mods/145"><img alt="Nexus Mods" src="https://img.shields.io/badge/Nexus-Mods-26262c?style=for-the-badge"></a>
+  <a href="https://github.com/ImmortalSouull"><img alt="Author" src="https://img.shields.io/badge/by-ImmortalSouull-26262c?style=for-the-badge"></a>
+</p>
+<!-- header:end -->
 
 **English** | [Русский](README.ru.md) | [Polski](README.pl.md)
 
-![Crafting Helper](showcase/nexus/final/01_cover.jpg)
 
 Green Hell gives you no way to see recipes until you've crafted them. A common complaint in recent negative Steam
 reviews is that you need a wiki or YouTube open on a second screen just to know what to put on the crafting table.
