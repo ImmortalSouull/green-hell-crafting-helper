@@ -235,4 +235,272 @@ Tłumaczenie przygotowane przy pomocy AI.
 © 2026 ImmortalSouull. Wszelkie prawa zastrzeżone — ten mod [b]nie jest open source[/b]. Publikuję go tylko tutaj, na GitHubie, i na [url=https://www.nexusmods.com/greenhell/mods/145]Nexus Mods[/url]. Możesz w niego grać, pokazywać go w filmach i na streamach (podając nazwę moda, autora ImmortalSouull i link do strony, z której go pobrano) oraz dodawać go do kolekcji Nexus. Ponowne wrzucanie, zmienione wersje, tłumaczenia i używanie kodu wymagają mojej zgody — Discord: [b]immortal_souul[/b]. Pełne warunki: [url=https://github.com/ImmortalSouull/green-hell-crafting-helper/blob/main/LICENSE]LICENSE[/url]; komponenty innych autorów: [url=https://github.com/ImmortalSouull/green-hell-crafting-helper/blob/main/THIRD_PARTY_NOTICES.txt]THIRD_PARTY_NOTICES.txt[/url].
 [/spoiler]
 
+[spoiler=Deutsch]
+In Green Hell siehst du Rezepte erst, wenn du sie hergestellt hast. In negativen Steam-Rezensionen heißt es oft, man brauche ein Wiki oder YouTube auf einem zweiten Bildschirm, nur um zu wissen, was auf den Werktisch gehört.
+
+Crafting Helper fügt ein [b]Rezeptbuch[/b] ins Spiel ein:
+
+[list]
+[*][b]K[/b] — Rezeptbuch öffnen / schließen (jederzeit: beim Laufen oder mit offenem Rucksack).
+[*][b]Suche[/b] — Tippe einen Gegenstand [b]oder eine Zutat[/b] ein: „Stein“ findet jedes Rezept mit Stein.
+[*][b]Jetzt herstellbar[/b] — Zeigt nur, was du jetzt aus deinem Rucksack (und dem, was du hältst) bauen kannst, und wie oft ([font=Courier New]bereit x3[/font]).
+[*][b]Zutaten[/b] — Zeigt [font=Courier New]vorhanden / nötig[/font] für jede Zutat. Hat eine Zutat ein eigenes Rezept, führt [b]Rezept[/b] dorthin. Die Liste [b]Wird verwendet für[/b] zeigt, wofür ein Gegenstand gut ist.
+[*][b]Auf den Werktisch legen[/b] — Ein Klick legt alle Zutaten auf den Werktisch, auch schwere Dinge, die du trägst, wie lange Stöcke. Dann nur noch [b]Herstellen[/b] drücken.
+[*][b]Anheften[/b] — Bis zu 5 Rezepte anheften. Sie bleiben mit aktuellen [font=Courier New]vorhanden / nötig[/font]-Zahlen auf dem Bildschirm, eine Meldung sagt, wenn alles da ist, und [b]Umschalt+K[/b] blendet sie aus / ein.
+[*][b]Bauen[/b] — Bauwerke (Unterstände, Feuer, Gestelle...) mit ihrem Bedarf.
+[/list]
+
+[list]
+[*]Gesperrte Rezepte (Baupläne, die du noch nicht gefunden hast) sind als [b]gesperrt[/b] markiert.
+[*]Nutzt die Namen und Symbole des Spiels selbst und folgt so der Spielsprache.
+[*]Esc leert zuerst die Suche und schließt dann das Buch. Solange das Buch offen ist, lösen Tasten keine Spielaktionen aus.
+[/list]
+
+[size=4][b][color=#c0473a]Installation[/color][/b][/size]
+[b]Am einfachsten:[/b] [font=Courier New]GreenHellCraftingHelper-<Version>-with-BepInEx.zip[/font] herunterladen und in den Green-Hell-Ordner entpacken (neben [font=Courier New]GH.exe[/font]). Darin sind BepInEx und die Mod. Spiel starten und [b]K[/b] drücken.
+
+[b]Von Hand:[/b]
+[list=1]
+[*][b]BepInEx 5[/b] (x64) installieren: [font=Courier New]BepInEx_win_x64_5.4.23.x.zip[/font] von den [url=https://github.com/BepInEx/BepInEx/releases]BepInEx-Releases[/url] laden und in den Green-Hell-Ordner (neben [font=Courier New]GH.exe[/font]) entpacken. Das Spiel einmal starten und beenden.
+[*]Den Ordner [font=Courier New]GreenHellCraftingHelper[/font] nach [font=Courier New]Green Hell\BepInEx\plugins\[/font] kopieren.
+[*]Spiel starten und [b]K[/b] drücken.
+[/list]
+
+[size=4][b][color=#c0473a]Einstellungen[/color][/b][/size]
+[font=Courier New]Green Hell\BepInEx\config\immortalsouul.greenhell.craftinghelper.cfg[/font] (entsteht beim ersten Start):
+[list]
+[*][font=Courier New]OpenRecipeBook[/font]: die Taste (Standard [font=Courier New]K[/font]).
+[*][font=Courier New]ShowAllRecipes[/font]: [font=Courier New]true[/font] zeigt jedes Rezept des Spiels, [font=Courier New]false[/font] nur Rezepte, die schon in deinem Notizbuch stehen (keine Spoiler).
+[*][font=Courier New]Scale[/font]: Größe der Oberfläche ([font=Courier New]0[/font] = automatisch).
+[*][font=Courier New]ShowBackpackHint[/font]: der kleine Hinweis „[K] Rezeptbuch“ bei offenem Rucksack.
+[*][font=Courier New]TogglePinnedRecipes[/font]: Taste zum Aus- / Einblenden der angehefteten Rezepte (Standard [font=Courier New]Shift+K[/font]).
+[*][font=Courier New]NotifyPinnedReady[/font]: die Meldung, wenn alles für ein angeheftetes Rezept gesammelt ist.
+[*][font=Courier New]SendErrorReports[/font]: Bei einem Fehler sendet die Mod einen kurzen Bericht (Fehlertext, Mod- und Spielversion, keine persönlichen Daten), damit er behoben werden kann. [font=Courier New]false[/font] schaltet das ab.
+[/list]
+
+[size=4][b][color=#c0473a]Kompatibilität[/color][/b][/size]
+[list]
+[*]Getestet mit Green Hell [b]v2.9.5[/b] (Build 114117), Survival: allein und im Koop (Host + ein Freund).
+[*]Ändert keine Spieldateien und fasst deine Spielstände nicht an. Angeheftete Rezepte stehen in der Konfigurationsdatei.
+[*]Koop: funktioniert für den Host und für Freunde mit der Mod (jeder hat sein eigenes Buch und seinen Tisch). Spieler ohne Mod sind nicht betroffen.
+[/list]
+
+[size=4][b][color=#c0473a]Änderungen[/color][/b][/size]
+Siehe die [url=https://github.com/ImmortalSouull/green-hell-crafting-helper/blob/main/README.md#changes]englische Seite[/url].
+
+[size=4][b][color=#c0473a]Deinstallieren[/color][/b][/size]
+[font=Courier New]BepInEx\plugins\GreenHellCraftingHelper[/font] löschen.
+
+[size=4][b][color=#c0473a]Mitwirkende[/color][/b][/size]
+[list]
+[*]Mod erstellt von Claude (KI von Anthropic) für [url=https://www.nexusmods.com/profile/ImmortalSouull]ImmortalSouull[/url], der sie veröffentlicht.
+[*]BepInEx und HarmonyX vom BepInEx-Team.
+[*]Green Hell von Creepy Jar.
+[/list]
+
+[size=4][b][color=#c0473a]Lizenz[/color][/b][/size]
+© 2026 ImmortalSouull. Alle Rechte vorbehalten — diese Mod ist [b]nicht Open Source[/b]. Sie wird nur hier auf GitHub und auf [url=https://www.nexusmods.com/greenhell/mods/145]Nexus Mods[/url] veröffentlicht. Du darfst sie spielen, in Videos und Streams zeigen (nenne die Mod, ihren Autor ImmortalSouull und die Seite, von der du sie geladen hast, mit Link) und sie zu Nexus Collections hinzufügen. Neu-Uploads, veränderte Versionen, Übersetzungen und die Wiederverwendung des Codes brauchen meine Erlaubnis — Discord: [b]immortal_souul[/b]. Vollständige Bedingungen: [url=https://github.com/ImmortalSouull/green-hell-crafting-helper/blob/main/LICENSE]LICENSE[/url]; Teile Dritter: [url=https://github.com/ImmortalSouull/green-hell-crafting-helper/blob/main/THIRD_PARTY_NOTICES.txt]THIRD_PARTY_NOTICES.txt[/url].
+[/spoiler]
+
+[spoiler=Español]
+Green Hell no te deja ver las recetas hasta que las has fabricado. En muchas reseñas negativas de Steam se repite que necesitas una wiki o YouTube en una segunda pantalla solo para saber qué poner en la mesa de fabricación.
+
+Crafting Helper añade al juego un [b]libro de recetas[/b]:
+
+[list]
+[*][b]K[/b] — Abre / cierra el libro de recetas (en cualquier momento: caminando o con la mochila abierta).
+[*][b]Buscar[/b] — Escribe un objeto [b]o un ingrediente[/b]: «piedra» encuentra todas las recetas que usan piedra.
+[*][b]Puedo fabricar ya[/b] — Muestra solo lo que puedes hacer ahora con tu mochila (y lo que llevas en la mano) y cuántas veces ([font=Courier New]listo x3[/font]).
+[*][b]Ingredientes[/b] — Muestra [font=Courier New]tienes / necesitas[/font] de cada ingrediente. Si un ingrediente tiene receta, haz clic en [b]receta[/b] para ir a ella. La lista [b]Se usa para[/b] muestra para qué sirve un objeto.
+[*][b]Poner en la mesa[/b] — Un clic pone todos los ingredientes en la mesa de fabricación, también objetos pesados que lleves, como palos largos. Luego solo pulsa [b]Fabricar[/b].
+[*][b]Fijar en pantalla[/b] — Fija hasta 5 recetas. Se quedan en pantalla con las cantidades [font=Courier New]tienes / necesitas[/font] al momento, un aviso te dice cuando tienes todo y [b]Mayús+K[/b] las oculta / muestra.
+[*][b]Construcción[/b] — Construcciones (refugios, fuego, soportes...) con lo que necesitan.
+[/list]
+
+[list]
+[*]Las recetas bloqueadas (planos que aún no has encontrado) se marcan como [b]bloqueadas[/b].
+[*]Usa los nombres e iconos del propio juego, así que sigue el idioma del juego.
+[*]Esc primero borra la búsqueda y luego cierra el libro. Con el libro abierto, las teclas no activan acciones del juego.
+[/list]
+
+[size=4][b][color=#c0473a]Instalación[/color][/b][/size]
+[b]Lo más fácil:[/b] descarga [font=Courier New]GreenHellCraftingHelper-<versión>-with-BepInEx.zip[/font] y descomprímelo en la carpeta de Green Hell (junto a [font=Courier New]GH.exe[/font]). Contiene BepInEx y el mod. Inicia el juego y pulsa [b]K[/b].
+
+[b]A mano:[/b]
+[list=1]
+[*]Instala [b]BepInEx 5[/b] (x64): descarga [font=Courier New]BepInEx_win_x64_5.4.23.x.zip[/font] de las [url=https://github.com/BepInEx/BepInEx/releases]versiones de BepInEx[/url] y descomprímelo en la carpeta de Green Hell (junto a [font=Courier New]GH.exe[/font]). Inicia el juego una vez y ciérralo.
+[*]Copia la carpeta [font=Courier New]GreenHellCraftingHelper[/font] en [font=Courier New]Green Hell\BepInEx\plugins\[/font].
+[*]Inicia el juego y pulsa [b]K[/b].
+[/list]
+
+[size=4][b][color=#c0473a]Ajustes[/color][/b][/size]
+[font=Courier New]Green Hell\BepInEx\config\immortalsouul.greenhell.craftinghelper.cfg[/font] (se crea en el primer inicio):
+[list]
+[*][font=Courier New]OpenRecipeBook[/font]: la tecla (por defecto [font=Courier New]K[/font]).
+[*][font=Courier New]ShowAllRecipes[/font]: [font=Courier New]true[/font] muestra todas las recetas del juego; [font=Courier New]false[/font] solo las que ya están en tu cuaderno (sin spoilers).
+[*][font=Courier New]Scale[/font]: tamaño de la interfaz ([font=Courier New]0[/font] = automático).
+[*][font=Courier New]ShowBackpackHint[/font]: el pequeño aviso «[K] Libro de recetas» con la mochila abierta.
+[*][font=Courier New]TogglePinnedRecipes[/font]: la tecla que oculta / muestra las recetas fijadas (por defecto [font=Courier New]Shift+K[/font]).
+[*][font=Courier New]NotifyPinnedReady[/font]: el aviso cuando tienes todo para una receta fijada.
+[*][font=Courier New]SendErrorReports[/font]: cuando el mod tiene un error envía un informe breve (texto del error, versión del mod y del juego, sin datos personales) para poder arreglarlo. [font=Courier New]false[/font] lo desactiva.
+[/list]
+
+[size=4][b][color=#c0473a]Compatibilidad[/color][/b][/size]
+[list]
+[*]Probado en Green Hell [b]v2.9.5[/b] (build 114117), Supervivencia: en solitario y en cooperativo (anfitrión + un amigo).
+[*]No cambia archivos del juego ni toca tus partidas. Las recetas fijadas se guardan en el archivo de configuración.
+[*]Cooperativo: funciona para el anfitrión y para los amigos que tengan el mod (cada uno tiene su libro y su mesa). A los jugadores sin el mod no les afecta.
+[/list]
+
+[size=4][b][color=#c0473a]Cambios[/color][/b][/size]
+Consulta la [url=https://github.com/ImmortalSouull/green-hell-crafting-helper/blob/main/README.md#changes]página en inglés[/url].
+
+[size=4][b][color=#c0473a]Desinstalar[/color][/b][/size]
+Borra [font=Courier New]BepInEx\plugins\GreenHellCraftingHelper[/font].
+
+[size=4][b][color=#c0473a]Créditos[/color][/b][/size]
+[list]
+[*]Mod creado por Claude (IA de Anthropic) para [url=https://www.nexusmods.com/profile/ImmortalSouull]ImmortalSouull[/url], que lo publica.
+[*]BepInEx y HarmonyX del equipo de BepInEx.
+[*]Green Hell de Creepy Jar.
+[/list]
+
+[size=4][b][color=#c0473a]Licencia[/color][/b][/size]
+© 2026 ImmortalSouull. Todos los derechos reservados — este mod [b]no es de código abierto[/b]. Solo se publica aquí en GitHub y en [url=https://www.nexusmods.com/greenhell/mods/145]Nexus Mods[/url]. Puedes jugarlo, mostrarlo en vídeos y directos (indica el mod, su autor ImmortalSouull y la página de donde lo descargaste, con enlace) y añadirlo a Nexus Collections. Volver a subirlo, versiones modificadas, traducciones y reutilizar el código requieren mi permiso — Discord: [b]immortal_souul[/b]. Condiciones completas: [url=https://github.com/ImmortalSouull/green-hell-crafting-helper/blob/main/LICENSE]LICENSE[/url]; partes de terceros: [url=https://github.com/ImmortalSouull/green-hell-crafting-helper/blob/main/THIRD_PARTY_NOTICES.txt]THIRD_PARTY_NOTICES.txt[/url].
+[/spoiler]
+
+[spoiler=Português (BR)]
+O Green Hell não deixa você ver as receitas até fabricá-las. Uma reclamação comum nas análises negativas da Steam é precisar de uma wiki ou do YouTube numa segunda tela só para saber o que colocar na bancada.
+
+O Crafting Helper adiciona ao jogo um [b]livro de receitas[/b]:
+
+[list]
+[*][b]K[/b] — Abre / fecha o livro de receitas (a qualquer momento: andando ou com a mochila aberta).
+[*][b]Busca[/b] — Digite um item [b]ou um ingrediente[/b]: "pedra" encontra todas as receitas que usam pedra.
+[*][b]Dá para fazer agora[/b] — Mostra só o que você consegue fazer agora com a mochila (e o que está segurando) e quantas vezes ([font=Courier New]pronto x3[/font]).
+[*][b]Ingredientes[/b] — Mostra [font=Courier New]tem / precisa[/font] de cada ingrediente. Se um ingrediente tem receita própria, clique em [b]receita[/b] para ir até ela. A lista [b]Usado para fazer[/b] mostra para que serve um item.
+[*][b]Colocar na bancada[/b] — Um clique coloca todos os ingredientes na bancada, até itens pesados que você carrega, como galhos longos. Depois é só apertar [b]Fabricar[/b].
+[*][b]Fixar na tela[/b] — Fixe até 5 receitas. Elas ficam na tela com as quantidades [font=Courier New]tem / precisa[/font] em tempo real, uma mensagem avisa quando você tem tudo e [b]Shift+K[/b] esconde / mostra.
+[*][b]Construção[/b] — Construções (abrigos, fogueira, suportes...) com o que precisam.
+[/list]
+
+[list]
+[*]Receitas bloqueadas (projetos que você ainda não achou) aparecem como [b]bloqueadas[/b].
+[*]Usa os nomes e ícones do próprio jogo, então segue o idioma do jogo.
+[*]Esc primeiro limpa a busca e depois fecha o livro. Com o livro aberto, as teclas não acionam ações do jogo.
+[/list]
+
+[size=4][b][color=#c0473a]Instalação[/color][/b][/size]
+[b]Mais fácil:[/b] baixe [font=Courier New]GreenHellCraftingHelper-<versão>-with-BepInEx.zip[/font] e extraia na pasta do Green Hell (ao lado de [font=Courier New]GH.exe[/font]). Ele traz o BepInEx e o mod. Inicie o jogo e aperte [b]K[/b].
+
+[b]Manual:[/b]
+[list=1]
+[*]Instale o [b]BepInEx 5[/b] (x64): baixe [font=Courier New]BepInEx_win_x64_5.4.23.x.zip[/font] das [url=https://github.com/BepInEx/BepInEx/releases]versões do BepInEx[/url] e extraia na pasta do Green Hell (ao lado de [font=Courier New]GH.exe[/font]). Inicie o jogo uma vez e feche.
+[*]Copie a pasta [font=Courier New]GreenHellCraftingHelper[/font] para [font=Courier New]Green Hell\BepInEx\plugins\[/font].
+[*]Inicie o jogo e aperte [b]K[/b].
+[/list]
+
+[size=4][b][color=#c0473a]Configurações[/color][/b][/size]
+[font=Courier New]Green Hell\BepInEx\config\immortalsouul.greenhell.craftinghelper.cfg[/font] (criado no primeiro início):
+[list]
+[*][font=Courier New]OpenRecipeBook[/font]: a tecla (padrão [font=Courier New]K[/font]).
+[*][font=Courier New]ShowAllRecipes[/font]: [font=Courier New]true[/font] mostra todas as receitas do jogo; [font=Courier New]false[/font] só as que já estão no seu caderno (sem spoilers).
+[*][font=Courier New]Scale[/font]: tamanho da interface ([font=Courier New]0[/font] = automático).
+[*][font=Courier New]ShowBackpackHint[/font]: o pequeno aviso "[K] Livro de receitas" com a mochila aberta.
+[*][font=Courier New]TogglePinnedRecipes[/font]: a tecla que esconde / mostra as receitas fixadas (padrão [font=Courier New]Shift+K[/font]).
+[*][font=Courier New]NotifyPinnedReady[/font]: a mensagem quando você juntou tudo para uma receita fixada.
+[*][font=Courier New]SendErrorReports[/font]: quando o mod encontra um erro, envia um relatório curto (texto do erro, versão do mod e do jogo, sem dados pessoais) para que ele seja corrigido. [font=Courier New]false[/font] desliga.
+[/list]
+
+[size=4][b][color=#c0473a]Compatibilidade[/color][/b][/size]
+[list]
+[*]Testado no Green Hell [b]v2.9.5[/b] (build 114117), Sobrevivência: sozinho e em cooperativo (anfitrião + um amigo).
+[*]Não altera arquivos do jogo nem mexe nos seus saves. As receitas fixadas ficam no arquivo de configuração.
+[*]Cooperativo: funciona para o anfitrião e para os amigos que têm o mod (cada um com seu livro e sua bancada). Jogadores sem o mod não são afetados.
+[/list]
+
+[size=4][b][color=#c0473a]Mudanças[/color][/b][/size]
+Veja a [url=https://github.com/ImmortalSouull/green-hell-crafting-helper/blob/main/README.md#changes]página em inglês[/url].
+
+[size=4][b][color=#c0473a]Desinstalar[/color][/b][/size]
+Apague [font=Courier New]BepInEx\plugins\GreenHellCraftingHelper[/font].
+
+[size=4][b][color=#c0473a]Créditos[/color][/b][/size]
+[list]
+[*]Mod criado pelo Claude (IA da Anthropic) para [url=https://www.nexusmods.com/profile/ImmortalSouull]ImmortalSouull[/url], que o publica.
+[*]BepInEx e HarmonyX pela equipe do BepInEx.
+[*]Green Hell da Creepy Jar.
+[/list]
+
+[size=4][b][color=#c0473a]Licença[/color][/b][/size]
+© 2026 ImmortalSouull. Todos os direitos reservados — este mod [b]não é de código aberto[/b]. Ele só é publicado aqui no GitHub e no [url=https://www.nexusmods.com/greenhell/mods/145]Nexus Mods[/url]. Você pode jogá-lo, mostrá-lo em vídeos e lives (cite o mod, o autor ImmortalSouull e a página de onde baixou, com link) e adicioná-lo a Nexus Collections. Reenvios, versões modificadas, traduções e reaproveitamento do código precisam da minha permissão — Discord: [b]immortal_souul[/b]. Termos completos: [url=https://github.com/ImmortalSouull/green-hell-crafting-helper/blob/main/LICENSE]LICENSE[/url]; partes de terceiros: [url=https://github.com/ImmortalSouull/green-hell-crafting-helper/blob/main/THIRD_PARTY_NOTICES.txt]THIRD_PARTY_NOTICES.txt[/url].
+[/spoiler]
+
+[spoiler=简体中文]
+在《Green Hell》（绿色地狱）里，没制作过的配方是看不到的。Steam 上很多差评都说，光是为了知道制作台上该放什么， 就得在第二块屏幕上开着维基或 YouTube。
+
+Crafting Helper 在游戏里加入了一本[b]配方书[/b]：
+
+[list]
+[*][b]K[/b] — 打开 / 关闭配方书（随时可用：走路时或打开背包时）。
+[*][b]搜索[/b] — 输入物品[b]或材料[/b]：输入“石头”就能找到所有用到石头的配方。
+[*][b]现在能做[/b] — 只显示你现在用背包里的东西（以及手上拿着的）能做的，以及能做几次（[font=Courier New]可做 x3[/font]）。
+[*][b]材料[/b] — 每种材料显示 [font=Courier New]已有 / 需要[/font]。如果某种材料本身也有配方，点击 [b]配方[/b] 即可跳转。[b]可用于制作[/b] 列表显示某个物品的用途。
+[*][b]放上制作台[/b] — 一键把所有材料放上制作台，包括你扛着的重物，比如长木棍。然后只需按 [b]制作[/b]。
+[*][b]固定到屏幕[/b] — 最多固定 5 个配方。它们会留在屏幕上，实时显示 [font=Courier New]已有 / 需要[/font]，集齐时会提示你，[b]Shift+K[/b] 可隐藏 / 显示。
+[*][b]建造[/b] — 建筑（庇护所、火堆、架子……）及其所需材料。
+[/list]
+
+[list]
+[*]未解锁的配方（还没找到的图纸）会标记为[b]未解锁[/b]。
+[*]使用游戏自己的物品名称和图标，因此跟随游戏语言。
+[*]Esc 先清空搜索，再关闭配方书。配方书打开时，按键不会触发游戏操作。
+[/list]
+
+[size=4][b][color=#c0473a]安装[/color][/b][/size]
+[b]最简单：[/b] 下载 [font=Courier New]GreenHellCraftingHelper-<版本>-with-BepInEx.zip[/font]，解压到 Green Hell 文件夹（[font=Courier New]GH.exe[/font] 旁边）。 里面包含 BepInEx 和本模组。启动游戏后按 [b]K[/b]。
+
+[b]手动：[/b]
+[list=1]
+[*]安装 [b]BepInEx 5[/b]（x64）：从 [url=https://github.com/BepInEx/BepInEx/releases]BepInEx 发布页[/url] 下载 [font=Courier New]BepInEx_win_x64_5.4.23.x.zip[/font]，解压到 Green Hell 文件夹（[font=Courier New]GH.exe[/font] 旁边）。启动一次游戏再退出。
+[*]把 [font=Courier New]GreenHellCraftingHelper[/font] 文件夹复制到 [font=Courier New]Green Hell\BepInEx\plugins\[/font]。
+[*]启动游戏后按 [b]K[/b]。
+[/list]
+
+[size=4][b][color=#c0473a]设置[/color][/b][/size]
+[font=Courier New]Green Hell\BepInEx\config\immortalsouul.greenhell.craftinghelper.cfg[/font]（首次启动后生成）：
+[list]
+[*][font=Courier New]OpenRecipeBook[/font]：快捷键（默认 [font=Courier New]K[/font]）。
+[*][font=Courier New]ShowAllRecipes[/font]：[font=Courier New]true[/font] 显示游戏中的所有配方；[font=Courier New]false[/font] 只显示笔记本里已有的配方（不剧透）。
+[*][font=Courier New]Scale[/font]：界面缩放（[font=Courier New]0[/font] = 自动）。
+[*][font=Courier New]ShowBackpackHint[/font]：打开背包时显示的小提示“[K] 配方书”。
+[*][font=Courier New]TogglePinnedRecipes[/font]：隐藏 / 显示固定配方的按键（默认 [font=Courier New]Shift+K[/font]）。
+[*][font=Courier New]NotifyPinnedReady[/font]：固定配方的材料集齐时的提示。
+[*][font=Courier New]SendErrorReports[/font]：模组出错时会发送一份简短报告（错误文本、模组和游戏版本，不含个人数据），以便修复。设为 [font=Courier New]false[/font] 即可关闭。
+[/list]
+
+[size=4][b][color=#c0473a]兼容性[/color][/b][/size]
+[list]
+[*]已在 Green Hell [b]v2.9.5[/b]（build 114117）生存模式中测试：单人和合作（房主 + 一位好友）。
+[*]不修改游戏文件，也不碰你的存档。固定的配方保存在配置文件中。
+[*]合作：房主和安装了模组的好友都能使用（每个人有自己的配方书和制作台）。没有安装模组的玩家不受影响。
+[/list]
+
+[size=4][b][color=#c0473a]更新记录[/color][/b][/size]
+见[url=https://github.com/ImmortalSouull/green-hell-crafting-helper/blob/main/README.md#changes]英文页面[/url]。
+
+[size=4][b][color=#c0473a]卸载[/color][/b][/size]
+删除 [font=Courier New]BepInEx\plugins\GreenHellCraftingHelper[/font]。
+
+[size=4][b][color=#c0473a]致谢[/color][/b][/size]
+[list]
+[*]模组由 Claude（Anthropic 的 AI）为 [url=https://www.nexusmods.com/profile/ImmortalSouull]ImmortalSouull[/url] 制作，由其发布。
+[*]BepInEx 和 HarmonyX 由 BepInEx 团队开发。
+[*]Green Hell 由 Creepy Jar 开发。
+[/list]
+
+[size=4][b][color=#c0473a]许可[/color][/b][/size]
+© 2026 ImmortalSouull。保留所有权利——本模组[b]不是开源的[/b]。它只发布在 GitHub 和 [url=https://www.nexusmods.com/greenhell/mods/145]Nexus Mods[/url]。你可以游玩、在视频和直播中展示（注明模组名、作者 ImmortalSouull 以及下载页面并附链接），也可以加入 Nexus Collections。重新上传、修改版本、翻译和复用代码需要我的许可——Discord：[b]immortal_souul[/b]。完整条款：[url=https://github.com/ImmortalSouull/green-hell-crafting-helper/blob/main/LICENSE]LICENSE[/url]；第三方部分：[url=https://github.com/ImmortalSouull/green-hell-crafting-helper/blob/main/THIRD_PARTY_NOTICES.txt]THIRD_PARTY_NOTICES.txt[/url]。
+[/spoiler]
+
 [center][color=#9a948e]Official pages: [url=https://github.com/ImmortalSouull/green-hell-crafting-helper]GitHub[/url] · [url=https://www.nexusmods.com/greenhell/mods/145]Nexus Mods[/url] · more mods: [url=https://www.nexusmods.com/profile/ImmortalSouull/mods]ImmortalSouull[/url][/color][/center]
