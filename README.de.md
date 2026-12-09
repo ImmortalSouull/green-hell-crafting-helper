@@ -27,7 +27,10 @@ Crafting Helper fügt ein **Rezeptbuch** ins Spiel ein:
 | **Bauen** | Bauwerke (Unterstände, Feuer, Gestelle...) mit ihrem Bedarf. |
 
 - Gesperrte Rezepte (Baupläne, die du noch nicht gefunden hast) sind als **gesperrt** markiert.
-- Nutzt die Namen und Symbole des Spiels selbst und folgt so der Spielsprache.
+- **Hinweise:** Eine fehlende Zutat, die du jetzt aus deinem Inventar herstellen kannst, ist mit **jetzt machbar**
+  markiert. Wenn das Aufgesammelte etwas ermöglicht, das du noch nie hergestellt hast, kommt eine Meldung
+  („Neu: du kannst jetzt herstellen ... [K]“).
+- Nutzt die Namen und Symbole des Spiels selbst und folgt so der Spielsprache. Auch der Text der Mod ist auf Deutsch.
 - Esc leert zuerst die Suche und schließt dann das Buch. Solange das Buch offen ist, lösen Tasten keine Spielaktionen aus.
 
 ## Installation
@@ -49,6 +52,7 @@ entpacken (neben `GH.exe`). Darin sind BepInEx und die Mod. Spiel starten und **
 - `ShowBackpackHint`: der kleine Hinweis „[K] Rezeptbuch“ bei offenem Rucksack.
 - `TogglePinnedRecipes`: Taste zum Aus- / Einblenden der angehefteten Rezepte (Standard `Shift+K`).
 - `NotifyPinnedReady`: die Meldung, wenn alles für ein angeheftetes Rezept gesammelt ist.
+- `NotifyNewCraftable`: die Meldung, wenn du mit dem Aufgesammelten etwas herstellen kannst, das du noch nie gemacht hast.
 - `SendErrorReports`: Bei einem Fehler sendet die Mod einen kurzen Bericht (Fehlertext, Mod- und Spielversion, keine
   persönlichen Daten), damit er behoben werden kann. `false` schaltet das ab.
 

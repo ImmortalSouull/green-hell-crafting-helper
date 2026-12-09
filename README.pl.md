@@ -28,8 +28,11 @@ Crafting Helper dodaje do gry **księgę przepisów**:
 | **Budowanie** | Konstrukcje (schronienia, ognisko, stojaki...) z tym, czego wymagają. |
 
 - Zablokowane przepisy (plany, których nie znalazłeś) są oznaczone jako **zablokowane**.
+- **Podpowiedzi:** brakujący składnik, który możesz zrobić od razu z tego, co masz, jest oznaczony **możesz zrobić**.
+  Gdy to, co podniesiesz, pozwala zrobić coś, czego jeszcze nie robiłeś, pojawia się komunikat
+  („Nowość: możesz już zrobić ... [K]”).
 - Używa nazw i ikon przedmiotów z samej gry, więc podąża za językiem gry. Własne teksty moda są po angielsku,
-  rosyjsku i polsku.
+  rosyjsku, polsku, niemiecku, hiszpańsku, brazylijsku-portugalsku i chińsku (uproszczonym).
 - Esc najpierw czyści wyszukiwanie, potem zamyka księgę. Gdy księga jest otwarta, klawisze nie wywołują akcji gry.
 
 ## Instalacja
@@ -52,6 +55,7 @@ Crafting Helper dodaje do gry **księgę przepisów**:
 - `ShowBackpackHint`: mała podpowiedź „[K] Księga przepisów” przy otwartym plecaku.
 - `TogglePinnedRecipes`: klawisz, który ukrywa / pokazuje przypięte przepisy (domyślnie `Shift+K`).
 - `NotifyPinnedReady`: komunikat, gdy zebrano wszystko do przypiętego przepisu.
+- `NotifyNewCraftable`: komunikat, gdy to, co podniosłeś, pozwala zrobić coś, czego jeszcze nie robiłeś.
 - `SendErrorReports`: przy błędzie mod wysyła krótki raport (treść błędu, wersje moda i gry, bez danych
   osobowych), żeby go naprawić. `false` wyłącza.
 
@@ -62,6 +66,10 @@ Crafting Helper dodaje do gry **księgę przepisów**:
   nic nie zauważą.
 
 ## Zmiany
+- **1.3.0**
+  - Podpowiedzi: **możesz zrobić** przy brakującym składniku, który zrobisz z tego, co masz, i komunikat, gdy możesz
+    zrobić coś nowego (`NotifyNewCraftable` go wyłącza).
+  - Teksty moda także po niemiecku, hiszpańsku, brazylijsku-portugalsku i chińsku uproszczonym (według języka gry).
 - **1.2.0**
   - Lista pokazuje, ile razy możesz coś teraz zrobić (`gotowe x3`), strona przepisu też.
   - Przypięte przepisy: „gotowe”, gdy masz wszystko, komunikat w chwili zebrania ostatniego składnika,

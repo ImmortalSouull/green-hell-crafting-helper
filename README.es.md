@@ -27,7 +27,10 @@ Crafting Helper añade al juego un **libro de recetas**:
 | **Construcción** | Construcciones (refugios, fuego, soportes...) con lo que necesitan. |
 
 - Las recetas bloqueadas (planos que aún no has encontrado) se marcan como **bloqueadas**.
-- Usa los nombres e iconos del propio juego, así que sigue el idioma del juego.
+- **Pistas:** un ingrediente que te falta y que puedes fabricar ya con lo que llevas se marca con **puedes hacerlo**.
+  Cuando lo que recoges te permite fabricar algo que nunca has hecho, aparece un aviso
+  («Nuevo: ya puedes fabricar ... [K]»).
+- Usa los nombres e iconos del propio juego, así que sigue el idioma del juego. El texto del mod también está en español.
 - Esc primero borra la búsqueda y luego cierra el libro. Con el libro abierto, las teclas no activan acciones del juego.
 
 ## Instalación
@@ -49,6 +52,7 @@ Hell (junto a `GH.exe`). Contiene BepInEx y el mod. Inicia el juego y pulsa **K*
 - `ShowBackpackHint`: el pequeño aviso «[K] Libro de recetas» con la mochila abierta.
 - `TogglePinnedRecipes`: la tecla que oculta / muestra las recetas fijadas (por defecto `Shift+K`).
 - `NotifyPinnedReady`: el aviso cuando tienes todo para una receta fijada.
+- `NotifyNewCraftable`: el aviso cuando lo que recogiste te permite fabricar algo que nunca has hecho.
 - `SendErrorReports`: cuando el mod tiene un error envía un informe breve (texto del error, versión del mod y del juego,
   sin datos personales) para poder arreglarlo. `false` lo desactiva.
 

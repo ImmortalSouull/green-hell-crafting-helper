@@ -27,7 +27,10 @@ O Crafting Helper adiciona ao jogo um **livro de receitas**:
 | **Construção** | Construções (abrigos, fogueira, suportes...) com o que precisam. |
 
 - Receitas bloqueadas (projetos que você ainda não achou) aparecem como **bloqueadas**.
-- Usa os nomes e ícones do próprio jogo, então segue o idioma do jogo.
+- **Dicas:** um ingrediente que falta e que você já pode criar com o que carrega aparece como **dá para fazer**.
+  Quando o que você pega permite criar algo que você nunca fez, aparece uma mensagem
+  ("Novo: agora você pode criar ... [K]").
+- Usa os nomes e ícones do próprio jogo, então segue o idioma do jogo. O texto do mod também está em português.
 - Esc primeiro limpa a busca e depois fecha o livro. Com o livro aberto, as teclas não acionam ações do jogo.
 
 ## Instalação
@@ -49,6 +52,7 @@ O Crafting Helper adiciona ao jogo um **livro de receitas**:
 - `ShowBackpackHint`: o pequeno aviso "[K] Livro de receitas" com a mochila aberta.
 - `TogglePinnedRecipes`: a tecla que esconde / mostra as receitas fixadas (padrão `Shift+K`).
 - `NotifyPinnedReady`: a mensagem quando você juntou tudo para uma receita fixada.
+- `NotifyNewCraftable`: a mensagem quando o que você pegou permite criar algo que você nunca fez.
 - `SendErrorReports`: quando o mod encontra um erro, envia um relatório curto (texto do erro, versão do mod e do jogo,
   sem dados pessoais) para que ele seja corrigido. `false` desliga.
 

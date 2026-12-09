@@ -28,8 +28,10 @@ Crafting Helper adds an in-game **recipe book**:
 | **Building** | Constructions (shelters, fire, racks...) with what they need. |
 
 - Locked recipes (blueprints you haven't found) are marked **locked**.
+- **Hints:** a missing ingredient you can make right now from what you carry is marked **can make now**. When
+  what you pick up lets you craft something you've never made, a message says so (`New: you can craft ... [K]`).
 - Uses the game's own item names and icons, so it follows the game's language. The mod's own text is in English,
-  Russian and Polish.
+  Russian, Polish, German, Spanish, Brazilian Portuguese and Simplified Chinese.
 - Esc first clears the search, then closes the book. While the book is open, keys don't trigger game actions.
 
 ## Install
@@ -52,6 +54,7 @@ Crafting Helper adds an in-game **recipe book**:
 - `ShowBackpackHint`: the small "[K] Recipe Book" hint shown with the backpack open.
 - `TogglePinnedRecipes`: the key that hides / shows the pinned recipes (default `Shift+K`).
 - `NotifyPinnedReady`: the message when everything for a pinned recipe is collected.
+- `NotifyNewCraftable`: the message when what you picked up lets you craft something you've never made.
 - `SendErrorReports`: when the mod hits an error it sends a short report (error text, mod and game version, no
   personal data) so it can be fixed. `false` turns it off.
 
@@ -62,6 +65,10 @@ Crafting Helper adds an in-game **recipe book**:
   Players without the mod are not affected.
 
 ## Changes
+- **1.3.0**
+  - Hints: **can make now** next to a missing ingredient you can craft from what you carry, and a message when you
+    can craft something new (`NotifyNewCraftable` turns it off).
+  - The mod's text in German, Spanish, Brazilian Portuguese and Simplified Chinese too (follows the game's language).
 - **1.2.0**
   - The list shows how many times you can craft something right now (`ready x3`), the recipe page too.
   - Pinned recipes: "ready" when you have everything, a message the moment you've collected the last ingredient,

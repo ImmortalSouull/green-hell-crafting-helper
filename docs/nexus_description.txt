@@ -14,7 +14,8 @@ Crafting Helper adds an in-game [b]recipe book[/b]:
 
 [list]
 [*]Locked recipes (blueprints you haven't found) are marked [b]locked[/b].
-[*]Uses the game's own item names and icons, so it follows the game's language. The mod's own text is in English, Russian and Polish.
+[*][b]Hints:[/b] a missing ingredient you can make right now from what you carry is marked [b]can make now[/b]. When what you pick up lets you craft something you've never made, a message says so ([font=Courier New]New: you can craft ... [K][/font]).
+[*]Uses the game's own item names and icons, so it follows the game's language. The mod's own text is in English, Russian, Polish, German, Spanish, Brazilian Portuguese and Simplified Chinese.
 [*]Esc first clears the search, then closes the book. While the book is open, keys don't trigger game actions.
 [/list]
 
@@ -37,6 +38,7 @@ Crafting Helper adds an in-game [b]recipe book[/b]:
 [*][font=Courier New]ShowBackpackHint[/font]: the small "[K] Recipe Book" hint shown with the backpack open.
 [*][font=Courier New]TogglePinnedRecipes[/font]: the key that hides / shows the pinned recipes (default [font=Courier New]Shift+K[/font]).
 [*][font=Courier New]NotifyPinnedReady[/font]: the message when everything for a pinned recipe is collected.
+[*][font=Courier New]NotifyNewCraftable[/font]: the message when what you picked up lets you craft something you've never made.
 [*][font=Courier New]SendErrorReports[/font]: when the mod hits an error it sends a short report (error text, mod and game version, no personal data) so it can be fixed. [font=Courier New]false[/font] turns it off.
 [/list]
 
@@ -49,6 +51,9 @@ Crafting Helper adds an in-game [b]recipe book[/b]:
 
 [size=4][b][color=#c0473a]Changes[/color][/b][/size]
 [list]
+[*][b]1.3.0[/b]
+[*]Hints: [b]can make now[/b] next to a missing ingredient you can craft from what you carry, and a message when you can craft something new ([font=Courier New]NotifyNewCraftable[/font] turns it off).
+[*]The mod's text in German, Spanish, Brazilian Portuguese and Simplified Chinese too (follows the game's language).
 [*][b]1.2.0[/b]
 [*]The list shows how many times you can craft something right now ([font=Courier New]ready x3[/font]), the recipe page too.
 [*]Pinned recipes: "ready" when you have everything, a message the moment you've collected the last ingredient, [b]Shift+K[/b] hides / shows them. Their box no longer cuts off the last ingredient.
@@ -92,7 +97,8 @@ Crafting Helper добавляет в игру [b]книгу рецептов[/b
 
 [list]
 [*]Закрытые рецепты (чертежи, которые вы ещё не нашли) помечены как [b]закрыто[/b].
-[*]Названия и иконки предметов берутся из самой игры, поэтому меняются вместе с её языком. Интерфейс мода на английском, русском и польском.
+[*][b]Подсказки:[/b] недостающий ингредиент, который можно скрафтить прямо сейчас из того, что есть, помечен [b]можно сделать[/b]. Когда подобранное позволяет сделать то, что вы ещё ни разу не делали, появляется сообщение («Новое: теперь можно скрафтить ... [K]»).
+[*]Названия и иконки предметов берутся из самой игры, поэтому меняются вместе с её языком. Интерфейс мода на английском, русском, польском, немецком, испанском, бразильском португальском и упрощённом китайском.
 [*]Esc сначала очищает поиск, потом закрывает книгу. Пока книга открыта, клавиши не вызывают игровые действия.
 [/list]
 
@@ -115,6 +121,7 @@ Crafting Helper добавляет в игру [b]книгу рецептов[/b
 [*][font=Courier New]ShowBackpackHint[/font]: маленькая подсказка «[K] Книга рецептов» при открытом рюкзаке.
 [*][font=Courier New]TogglePinnedRecipes[/font]: клавиша, которая прячет / показывает закреплённые рецепты (по умолчанию [font=Courier New]Shift+K[/font]).
 [*][font=Courier New]NotifyPinnedReady[/font]: сообщение, когда для закреплённого рецепта собрано всё.
+[*][font=Courier New]NotifyNewCraftable[/font]: сообщение, когда подобранное позволяет скрафтить то, что вы ещё не делали.
 [*][font=Courier New]SendErrorReports[/font]: при ошибке мод отправляет короткий отчёт (текст ошибки, версии мода и игры, без личных данных), чтобы её исправить. [font=Courier New]false[/font] — отключить.
 [/list]
 
@@ -127,6 +134,9 @@ Crafting Helper добавляет в игру [b]книгу рецептов[/b
 
 [size=4][b][color=#c0473a]Изменения[/color][/b][/size]
 [list]
+[*][b]1.3.0[/b]
+[*]Подсказки: [b]можно сделать[/b] у недостающего ингредиента, который можно скрафтить из того, что есть, и сообщение, когда можно сделать что-то новое ([font=Courier New]NotifyNewCraftable[/font] выключает его).
+[*]Текст мода ещё и на немецком, испанском, бразильском португальском и упрощённом китайском (по языку игры).
 [*][b]1.2.0[/b]
 [*]В списке видно, сколько раз можно скрафтить предмет прямо сейчас ([font=Courier New]готово x3[/font]), на странице рецепта тоже.
 [*]Закреплённые рецепты: «готово», когда всё есть, сообщение в момент, когда собран последний ингредиент, [b]Shift+K[/b] прячет / показывает их. Рамка больше не обрезает последний ингредиент.
@@ -171,7 +181,8 @@ Crafting Helper dodaje do gry [b]księgę przepisów[/b]:
 
 [list]
 [*]Zablokowane przepisy (plany, których nie znalazłeś) są oznaczone jako [b]zablokowane[/b].
-[*]Używa nazw i ikon przedmiotów z samej gry, więc podąża za językiem gry. Własne teksty moda są po angielsku, rosyjsku i polsku.
+[*][b]Podpowiedzi:[/b] brakujący składnik, który możesz zrobić od razu z tego, co masz, jest oznaczony [b]możesz zrobić[/b]. Gdy to, co podniesiesz, pozwala zrobić coś, czego jeszcze nie robiłeś, pojawia się komunikat („Nowość: możesz już zrobić ... [K]”).
+[*]Używa nazw i ikon przedmiotów z samej gry, więc podąża za językiem gry. Własne teksty moda są po angielsku, rosyjsku, polsku, niemiecku, hiszpańsku, brazylijsku-portugalsku i chińsku (uproszczonym).
 [*]Esc najpierw czyści wyszukiwanie, potem zamyka księgę. Gdy księga jest otwarta, klawisze nie wywołują akcji gry.
 [/list]
 
@@ -194,6 +205,7 @@ Crafting Helper dodaje do gry [b]księgę przepisów[/b]:
 [*][font=Courier New]ShowBackpackHint[/font]: mała podpowiedź „[K] Księga przepisów” przy otwartym plecaku.
 [*][font=Courier New]TogglePinnedRecipes[/font]: klawisz, który ukrywa / pokazuje przypięte przepisy (domyślnie [font=Courier New]Shift+K[/font]).
 [*][font=Courier New]NotifyPinnedReady[/font]: komunikat, gdy zebrano wszystko do przypiętego przepisu.
+[*][font=Courier New]NotifyNewCraftable[/font]: komunikat, gdy to, co podniosłeś, pozwala zrobić coś, czego jeszcze nie robiłeś.
 [*][font=Courier New]SendErrorReports[/font]: przy błędzie mod wysyła krótki raport (treść błędu, wersje moda i gry, bez danych osobowych), żeby go naprawić. [font=Courier New]false[/font] wyłącza.
 [/list]
 
@@ -206,6 +218,9 @@ Crafting Helper dodaje do gry [b]księgę przepisów[/b]:
 
 [size=4][b][color=#c0473a]Zmiany[/color][/b][/size]
 [list]
+[*][b]1.3.0[/b]
+[*]Podpowiedzi: [b]możesz zrobić[/b] przy brakującym składniku, który zrobisz z tego, co masz, i komunikat, gdy możesz zrobić coś nowego ([font=Courier New]NotifyNewCraftable[/font] go wyłącza).
+[*]Teksty moda także po niemiecku, hiszpańsku, brazylijsku-portugalsku i chińsku uproszczonym (według języka gry).
 [*][b]1.2.0[/b]
 [*]Lista pokazuje, ile razy możesz coś teraz zrobić ([font=Courier New]gotowe x3[/font]), strona przepisu też.
 [*]Przypięte przepisy: „gotowe”, gdy masz wszystko, komunikat w chwili zebrania ostatniego składnika, [b]Shift+K[/b] je ukrywa / pokazuje. Ramka nie ucina już ostatniego składnika.
@@ -252,7 +267,8 @@ Crafting Helper fügt ein [b]Rezeptbuch[/b] ins Spiel ein:
 
 [list]
 [*]Gesperrte Rezepte (Baupläne, die du noch nicht gefunden hast) sind als [b]gesperrt[/b] markiert.
-[*]Nutzt die Namen und Symbole des Spiels selbst und folgt so der Spielsprache.
+[*][b]Hinweise:[/b] Eine fehlende Zutat, die du jetzt aus deinem Inventar herstellen kannst, ist mit [b]jetzt machbar[/b] markiert. Wenn das Aufgesammelte etwas ermöglicht, das du noch nie hergestellt hast, kommt eine Meldung („Neu: du kannst jetzt herstellen ... [K]“).
+[*]Nutzt die Namen und Symbole des Spiels selbst und folgt so der Spielsprache. Auch der Text der Mod ist auf Deutsch.
 [*]Esc leert zuerst die Suche und schließt dann das Buch. Solange das Buch offen ist, lösen Tasten keine Spielaktionen aus.
 [/list]
 
@@ -275,6 +291,7 @@ Crafting Helper fügt ein [b]Rezeptbuch[/b] ins Spiel ein:
 [*][font=Courier New]ShowBackpackHint[/font]: der kleine Hinweis „[K] Rezeptbuch“ bei offenem Rucksack.
 [*][font=Courier New]TogglePinnedRecipes[/font]: Taste zum Aus- / Einblenden der angehefteten Rezepte (Standard [font=Courier New]Shift+K[/font]).
 [*][font=Courier New]NotifyPinnedReady[/font]: die Meldung, wenn alles für ein angeheftetes Rezept gesammelt ist.
+[*][font=Courier New]NotifyNewCraftable[/font]: die Meldung, wenn du mit dem Aufgesammelten etwas herstellen kannst, das du noch nie gemacht hast.
 [*][font=Courier New]SendErrorReports[/font]: Bei einem Fehler sendet die Mod einen kurzen Bericht (Fehlertext, Mod- und Spielversion, keine persönlichen Daten), damit er behoben werden kann. [font=Courier New]false[/font] schaltet das ab.
 [/list]
 
@@ -319,7 +336,8 @@ Crafting Helper añade al juego un [b]libro de recetas[/b]:
 
 [list]
 [*]Las recetas bloqueadas (planos que aún no has encontrado) se marcan como [b]bloqueadas[/b].
-[*]Usa los nombres e iconos del propio juego, así que sigue el idioma del juego.
+[*][b]Pistas:[/b] un ingrediente que te falta y que puedes fabricar ya con lo que llevas se marca con [b]puedes hacerlo[/b]. Cuando lo que recoges te permite fabricar algo que nunca has hecho, aparece un aviso («Nuevo: ya puedes fabricar ... [K]»).
+[*]Usa los nombres e iconos del propio juego, así que sigue el idioma del juego. El texto del mod también está en español.
 [*]Esc primero borra la búsqueda y luego cierra el libro. Con el libro abierto, las teclas no activan acciones del juego.
 [/list]
 
@@ -342,6 +360,7 @@ Crafting Helper añade al juego un [b]libro de recetas[/b]:
 [*][font=Courier New]ShowBackpackHint[/font]: el pequeño aviso «[K] Libro de recetas» con la mochila abierta.
 [*][font=Courier New]TogglePinnedRecipes[/font]: la tecla que oculta / muestra las recetas fijadas (por defecto [font=Courier New]Shift+K[/font]).
 [*][font=Courier New]NotifyPinnedReady[/font]: el aviso cuando tienes todo para una receta fijada.
+[*][font=Courier New]NotifyNewCraftable[/font]: el aviso cuando lo que recogiste te permite fabricar algo que nunca has hecho.
 [*][font=Courier New]SendErrorReports[/font]: cuando el mod tiene un error envía un informe breve (texto del error, versión del mod y del juego, sin datos personales) para poder arreglarlo. [font=Courier New]false[/font] lo desactiva.
 [/list]
 
@@ -386,7 +405,8 @@ O Crafting Helper adiciona ao jogo um [b]livro de receitas[/b]:
 
 [list]
 [*]Receitas bloqueadas (projetos que você ainda não achou) aparecem como [b]bloqueadas[/b].
-[*]Usa os nomes e ícones do próprio jogo, então segue o idioma do jogo.
+[*][b]Dicas:[/b] um ingrediente que falta e que você já pode criar com o que carrega aparece como [b]dá para fazer[/b]. Quando o que você pega permite criar algo que você nunca fez, aparece uma mensagem ("Novo: agora você pode criar ... [K]").
+[*]Usa os nomes e ícones do próprio jogo, então segue o idioma do jogo. O texto do mod também está em português.
 [*]Esc primeiro limpa a busca e depois fecha o livro. Com o livro aberto, as teclas não acionam ações do jogo.
 [/list]
 
@@ -409,6 +429,7 @@ O Crafting Helper adiciona ao jogo um [b]livro de receitas[/b]:
 [*][font=Courier New]ShowBackpackHint[/font]: o pequeno aviso "[K] Livro de receitas" com a mochila aberta.
 [*][font=Courier New]TogglePinnedRecipes[/font]: a tecla que esconde / mostra as receitas fixadas (padrão [font=Courier New]Shift+K[/font]).
 [*][font=Courier New]NotifyPinnedReady[/font]: a mensagem quando você juntou tudo para uma receita fixada.
+[*][font=Courier New]NotifyNewCraftable[/font]: a mensagem quando o que você pegou permite criar algo que você nunca fez.
 [*][font=Courier New]SendErrorReports[/font]: quando o mod encontra um erro, envia um relatório curto (texto do erro, versão do mod e do jogo, sem dados pessoais) para que ele seja corrigido. [font=Courier New]false[/font] desliga.
 [/list]
 
@@ -453,7 +474,8 @@ Crafting Helper 在游戏里加入了一本[b]配方书[/b]：
 
 [list]
 [*]未解锁的配方（还没找到的图纸）会标记为[b]未解锁[/b]。
-[*]使用游戏自己的物品名称和图标，因此跟随游戏语言。
+[*][b]提示：[/b]缺少的材料如果现在就能用身上的东西做出来，会标记为[b]现在能做[/b]。捡到的东西让你能制作从没做过的物品时，会弹出提示（「新：现在可以制作 ... [K]」）。
+[*]使用游戏自己的物品名称和图标，因此跟随游戏语言。模组自己的文字也有简体中文。
 [*]Esc 先清空搜索，再关闭配方书。配方书打开时，按键不会触发游戏操作。
 [/list]
 
@@ -476,6 +498,7 @@ Crafting Helper 在游戏里加入了一本[b]配方书[/b]：
 [*][font=Courier New]ShowBackpackHint[/font]：打开背包时显示的小提示“[K] 配方书”。
 [*][font=Courier New]TogglePinnedRecipes[/font]：隐藏 / 显示固定配方的按键（默认 [font=Courier New]Shift+K[/font]）。
 [*][font=Courier New]NotifyPinnedReady[/font]：固定配方的材料集齐时的提示。
+[*][font=Courier New]NotifyNewCraftable[/font]：捡到的东西让你能制作从没做过的物品时的提示。
 [*][font=Courier New]SendErrorReports[/font]：模组出错时会发送一份简短报告（错误文本、模组和游戏版本，不含个人数据），以便修复。设为 [font=Courier New]false[/font] 即可关闭。
 [/list]
 
