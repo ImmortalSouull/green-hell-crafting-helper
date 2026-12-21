@@ -65,6 +65,11 @@ Crafting Helper adds an in-game **recipe book**:
   Players without the mod are not affected.
 
 ## Changes
+- **1.3.1**
+  - Nothing personal in error reports any more, checked in the whole code with made-up players: names (Windows, PC,
+    Steam, nicknames), IP addresses, Steam and other ids, mail addresses and folder paths are taken out of every
+    text before it is sent.
+  - No memory dumps are sent, and the report server no longer works out a city from the sender's address.
 - **1.3.0**
   - Hints: **can make now** next to a missing ingredient you can craft from what you carry, and a message when you
     can craft something new (`NotifyNewCraftable` turns it off).

@@ -66,6 +66,11 @@ Crafting Helper dodaje do gry **księgę przepisów**:
   nic nie zauważą.
 
 ## Zmiany
+- **1.3.1**
+  - W raportach błędów nie ma już niczego osobistego, sprawdzone w całym kodzie na zmyślonych graczach: nazwy
+    (Windows, PC, Steam, nicki), adresy IP, Steam ID i inne numery, adresy e-mail i ścieżki folderów są usuwane z
+    każdego tekstu przed wysłaniem.
+  - Zrzuty pamięci nie są wysyłane, a serwer raportów nie ustala już miasta na podstawie adresu nadawcy.
 - **1.3.0**
   - Podpowiedzi: **możesz zrobić** przy brakującym składniku, który zrobisz z tego, co masz, i komunikat, gdy możesz
     zrobić coś nowego (`NotifyNewCraftable` go wyłącza).
