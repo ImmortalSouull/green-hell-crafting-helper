@@ -50,6 +50,7 @@ Crafting Helper 在游戏里加入了一本**配方书**：
 - `TogglePinnedRecipes`：隐藏 / 显示固定配方的按键（默认 `Shift+K`）。
 - `NotifyPinnedReady`：固定配方的材料集齐时的提示。
 - `NotifyNewCraftable`：捡到的东西让你能制作从没做过的物品时的提示。
+- `CheckForUpdates`：每次启动游戏时向 GitHub 查询一次最新版本号。设为 `false` 可关闭。
 - `SendErrorReports`：模组出错时会发送一份简短报告（错误文本、模组和游戏版本，不含个人数据），以便修复。设为 `false` 即可关闭。
 
 ## 兼容性

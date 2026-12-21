@@ -55,6 +55,7 @@ Crafting Helper adds an in-game **recipe book**:
 - `TogglePinnedRecipes`: the key that hides / shows the pinned recipes (default `Shift+K`).
 - `NotifyPinnedReady`: the message when everything for a pinned recipe is collected.
 - `NotifyNewCraftable`: the message when what you picked up lets you craft something you've never made.
+- `CheckForUpdates`: asks GitHub for the latest version number once per start. `false` turns it off.
 - `SendErrorReports`: when the mod hits an error it sends a short report (error text, mod and game version, no
   personal data) so it can be fixed. `false` turns it off.
 
@@ -65,6 +66,11 @@ Crafting Helper adds an in-game **recipe book**:
   Players without the mod are not affected.
 
 ## Changes
+- **1.3.2**
+  - When a newer version is out, a message shows it shortly after the game starts. The mod asks GitHub for the
+    version number once per start and sends nothing about you; `CheckForUpdates = false` in the settings turns it
+    off.
+  - Fixed: the lower edge of the letters was cut off in the pinned list and in messages, and a long message under the list lost its end.
 - **1.3.1**
   - Nothing personal in error reports any more, checked in the whole code with made-up players: names (Windows, PC,
     Steam, nicknames), IP addresses, Steam and other ids, mail addresses and folder paths are taken out of every

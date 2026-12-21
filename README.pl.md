@@ -56,6 +56,7 @@ Crafting Helper dodaje do gry **księgę przepisów**:
 - `TogglePinnedRecipes`: klawisz, który ukrywa / pokazuje przypięte przepisy (domyślnie `Shift+K`).
 - `NotifyPinnedReady`: komunikat, gdy zebrano wszystko do przypiętego przepisu.
 - `NotifyNewCraftable`: komunikat, gdy to, co podniosłeś, pozwala zrobić coś, czego jeszcze nie robiłeś.
+- `CheckForUpdates`: raz na uruchomienie pyta GitHub o numer najnowszej wersji. `false` to wyłącza.
 - `SendErrorReports`: przy błędzie mod wysyła krótki raport (treść błędu, wersje moda i gry, bez danych
   osobowych), żeby go naprawić. `false` wyłącza.
 
@@ -66,6 +67,11 @@ Crafting Helper dodaje do gry **księgę przepisów**:
   nic nie zauważą.
 
 ## Zmiany
+- **1.3.2**
+  - Gdy wyjdzie nowsza wersja, krótko po uruchomieniu gry pojawi się komunikat. Mod raz na uruchomienie pyta
+    GitHub o numer wersji i nie wysyła niczego o tobie; `CheckForUpdates = false` w ustawieniach wyłącza
+    sprawdzanie.
+  - Poprawione: na przypiętej liście i w komunikatach ucinało dół liter, a długi komunikat pod listą tracił koniec.
 - **1.3.1**
   - W raportach błędów nie ma już niczego osobistego, sprawdzone w całym kodzie na zmyślonych graczach: nazwy
     (Windows, PC, Steam, nicki), adresy IP, Steam ID i inne numery, adresy e-mail i ścieżki folderów są usuwane z

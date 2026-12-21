@@ -53,6 +53,7 @@ entpacken (neben `GH.exe`). Darin sind BepInEx und die Mod. Spiel starten und **
 - `TogglePinnedRecipes`: Taste zum Aus- / Einblenden der angehefteten Rezepte (Standard `Shift+K`).
 - `NotifyPinnedReady`: die Meldung, wenn alles für ein angeheftetes Rezept gesammelt ist.
 - `NotifyNewCraftable`: die Meldung, wenn du mit dem Aufgesammelten etwas herstellen kannst, das du noch nie gemacht hast.
+- `CheckForUpdates`: fragt GitHub einmal pro Spielstart nach der neuesten Versionsnummer. `false` schaltet das ab.
 - `SendErrorReports`: Bei einem Fehler sendet die Mod einen kurzen Bericht (Fehlertext, Mod- und Spielversion, keine
   persönlichen Daten), damit er behoben werden kann. `false` schaltet das ab.
 

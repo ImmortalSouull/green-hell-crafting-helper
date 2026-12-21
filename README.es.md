@@ -53,6 +53,7 @@ Hell (junto a `GH.exe`). Contiene BepInEx y el mod. Inicia el juego y pulsa **K*
 - `TogglePinnedRecipes`: la tecla que oculta / muestra las recetas fijadas (por defecto `Shift+K`).
 - `NotifyPinnedReady`: el aviso cuando tienes todo para una receta fijada.
 - `NotifyNewCraftable`: el aviso cuando lo que recogiste te permite fabricar algo que nunca has hecho.
+- `CheckForUpdates`: pregunta a GitHub una vez por inicio cuál es la última versión. `false` lo desactiva.
 - `SendErrorReports`: cuando el mod tiene un error envía un informe breve (texto del error, versión del mod y del juego,
   sin datos personales) para poder arreglarlo. `false` lo desactiva.
 

@@ -53,6 +53,7 @@ O Crafting Helper adiciona ao jogo um **livro de receitas**:
 - `TogglePinnedRecipes`: a tecla que esconde / mostra as receitas fixadas (padrão `Shift+K`).
 - `NotifyPinnedReady`: a mensagem quando você juntou tudo para uma receita fixada.
 - `NotifyNewCraftable`: a mensagem quando o que você pegou permite criar algo que você nunca fez.
+- `CheckForUpdates`: pergunta ao GitHub uma vez por início qual é a versão mais recente. `false` desativa.
 - `SendErrorReports`: quando o mod encontra um erro, envia um relatório curto (texto do erro, versão do mod e do jogo,
   sem dados pessoais) para que ele seja corrigido. `false` desliga.
 
